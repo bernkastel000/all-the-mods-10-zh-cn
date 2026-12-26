@@ -25,7 +25,7 @@ All the Mods 10 集合了科技、魔法和冒险模组。任务会介绍主要�
 
 简体中文翻译与本地化由 BERN 制作。如原作者希望下架，我会撤下这份汉化。
 
-[BERN 的 Telegram 频道](https://t.me/bern_000)
+[BERN 的 Telegram 频道](https://t.me/bern_000) · [Boosty](https://boosty.to/bernkas) · [Patreon](https://www.patreon.com/c/bernkas/)
 
 #ATM10 #AllTheMods10 #AllTheMods #Minecraft #简体中文汉化
 
