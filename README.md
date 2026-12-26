@@ -39,8 +39,6 @@ All the Mods 10 集合了科技、魔法和冒险模组。任务会介绍主要�
 
 [![All the Mods 10 - 简体中文汉化 · 截图 2](./02-03-endgame-quest.png)](./02-03-endgame-quest.png)
 
-[![All the Mods 10 - 简体中文汉化 · 截图 3](./03-04-jei-search.png)](./03-04-jei-search.png)
-
 [![All the Mods 10 - 简体中文汉化 · 截图 4](./04-02-quest.png)](./04-02-quest.png)
 
 [![All the Mods 10 - 简体中文汉化 · 截图 5](./05-01-menu.png)](./05-01-menu.png)
